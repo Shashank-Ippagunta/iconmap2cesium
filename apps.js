@@ -3,7 +3,7 @@ const viewer = new Cesium.Viewer("cesiumContainer", {
     animation: false,
     timeline: false,
     infoBox: false,
-    selectionIndicator: false
+    selectionIndicator: false,
     baseLayerPicker: false,
     geocoder: false,
     baseLayer: new Cesium.ImageryLayer(
