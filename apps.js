@@ -6,9 +6,10 @@ const viewer = new Cesium.Viewer("cesiumContainer", {
     selectionIndicator: false,
     baseLayerPicker: false,
     geocoder: false,
-    baseLayer: new Cesium.ImageryLayer(
-        new Cesium.OpenStreetMapImageryProvider({ url: "https://tile.openstreetmap.org/" })
-    )
+    baseLayer: Cesium.ImageryLayer.fromWorldImagery()
+   // baseLayer: new Cesium.ImageryLayer(
+   //     new Cesium.OpenStreetMapImageryProvider({ url: "https://tile.openstreetmap.org/" })
+  //  )
 });
 
 try {
