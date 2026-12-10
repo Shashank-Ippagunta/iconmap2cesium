@@ -4,6 +4,11 @@ const viewer = new Cesium.Viewer("cesiumContainer", {
     timeline: false,
     infoBox: false,
     selectionIndicator: false
+    baseLayerPicker: false,
+    geocoder: false,
+    baseLayer: new Cesium.ImageryLayer(
+        new Cesium.OpenStreetMapImageryProvider({ url: "https://tile.openstreetmap.org/" })
+    )
 });
 
 try {
